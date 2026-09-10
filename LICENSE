@@ -1,0 +1,13 @@
+Copyright (c) 2026 Tom Regpala
+
+The PCB layout, footprint assignments, fabrication outputs, and
+documentation in this repository are licensed under the CERN Open
+Hardware Licence Version 2 - Permissive (CERN-OHL-P v2).
+
+Full text: https://ohwr.org/cern_ohl_p_v2.txt
+
+The underlying circuit design is the work of Tobias Almqvist and
+David Nordberg, published in their 2019 thesis and available via
+DiVA at http://www.diva-portal.org/smash/record.jsf?pid=diva2:1353365
+This license applies to the layout implementation in this repository,
+not to the original circuit design.

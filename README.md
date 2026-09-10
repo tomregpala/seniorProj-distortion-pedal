@@ -4,8 +4,8 @@ A two-layer PCB implementation of a JFET-gated distortion circuit for electric g
 
 The underlying circuit is not mine. It comes from Almqvist and Nordberg's 2019 thesis, *Noise-free distortion pedal for electric guitars: Designing and constructing a unique distortion pedal for live playing guitarists*. My contribution is the PCB: shrinking the original layout to enclosure dimensions, arranging the I/O and potentiometer connections for practical wiring, and taking the design through to fabrication outputs.
 
-<!-- ![Assembled board](images/board-photo.jpg) -->
-<!-- ![3D render](images/render.png) -->
+<!-- ![3D render](images/SeniorProj.png) -->
+<!-- ![3D render](images/SeniorProj_angled.png) -->
 
 ## Overview
 
