@@ -1,6 +1,6 @@
-# Noise-Free Distortion Pedal — 1590B PCB
+# Noise-Gated Distortion Pedal — 1590B-Size PCB
 
-A two-layer PCB implementation of a JFET-gated distortion circuit for electric guitar, redesigned to fit a standard 1590B pedal enclosure.
+A two-layer PCB implementation of a JFET-gated distortion circuit for electric guitar, redesigned to fit a 1590B-size pedal enclosure.
 
 The underlying circuit is not mine. It comes from Almqvist and Nordberg's 2019 thesis, *Noise-free distortion pedal for electric guitars: Designing and constructing a unique distortion pedal for live playing guitarists*. My contribution is the PCB: shrinking the original layout to enclosure dimensions, arranging the I/O and potentiometer connections for practical wiring, and taking the design through to fabrication outputs.
 
@@ -18,8 +18,8 @@ The published design was laid out on a board larger than a standard stompbox enc
 | | |
 |---|---|
 | Layers | 2 |
-| Dimensions | 86.5 × 54.5 mm |
-| Enclosure | Hammond 1590B |
+| Dimensions | 87.0 × 55.0 mm |
+| Enclosure | 3D-printed PLA, 1590B size |
 | Supply | 9 V DC |
 | Assembly | Mixed through-hole and SMD |
 | Mounting | Jack-supported |
@@ -89,16 +89,16 @@ Beyond correcting the four faults above:
 
 ```
 hardware/
-  kicad/            KiCad project files (schematic, PCB, libraries)
-  schematic.pdf     Full schematic, exported
-  bom.csv           Bill of materials
+  kicad/            KiCad project files (schematic, PCB, project)
+  Schematic.pdf     Full schematic, exported
+  BOM.csv           Bill of materials
   gerbers/          Fabrication outputs
-docs/               Design report and notes
-images/             Board photos and 3D renders
+docs/               Senior project final report
+images/             3D renders of the board
 ```
 
 ## Credits
 
 Original circuit design: Tobias Almqvist and David Nordberg, *Noise-free distortion pedal for electric guitars: Designing and constructing a unique distortion pedal for live playing guitarists*, 2019.
 
-PCB layout, enclosure adaptation, and fabrication outputs: this repository. Solo project.
+PCB layout (including fitting the board to the 1590B-size enclosure) and fabrication outputs: mine. This was my part of a two-person senior project at CSU Bakersfield; my teammate Martin Caballero built the project's central controller.
